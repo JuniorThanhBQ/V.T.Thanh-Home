@@ -1,9 +1,9 @@
 plugins {
 	java
-	id("org.springframework.boot") version "4.1.2"
+	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
-	id("com.diffplug.spotless") version "8.11.0"
-	id("com.autonomousapps.dependency-analysis") version "3.20.3"
+	id("com.diffplug.spotless") version "8.12.0"
+	id("com.autonomousapps.dependency-analysis") version "3.20.4"
 	checkstyle
 }
 
@@ -38,7 +38,7 @@ repositories {
 extra["tomcat.version"] = "11.0.25"
 
 dependencies {
-	implementation("io.sentry:sentry-spring-boot-4-starter:8.64.0")
+	implementation("io.sentry:sentry-spring-boot-4-starter:8.65.0")
 	implementation("org.springframework.boot:spring-boot-starter-actuator")
 	implementation("org.springframework.boot:spring-boot-starter-data-jpa")
 	implementation("org.springframework.boot:spring-boot-starter-webmvc")
