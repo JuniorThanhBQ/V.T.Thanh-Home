@@ -38,7 +38,7 @@ repositories {
 extra["tomcat.version"] = "11.0.25"
 
 dependencies {
-	implementation("io.sentry:sentry-spring-boot-4-starter:8.66.0")
+	implementation("io.sentry:sentry-spring-boot-4-starter:8.67.0")
 	implementation("org.springframework.boot:spring-boot-starter-actuator")
 	implementation("org.springframework.boot:spring-boot-starter-data-jpa")
 	implementation("org.springframework.boot:spring-boot-starter-webmvc")
