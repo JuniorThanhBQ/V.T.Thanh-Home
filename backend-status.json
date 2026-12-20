@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "backend",
-  "message": "429 Error",
+  "message": "Unreachable",
   "color": "red"
 }
