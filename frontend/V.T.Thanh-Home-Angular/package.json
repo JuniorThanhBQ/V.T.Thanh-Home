@@ -53,7 +53,7 @@
     "@angular/compiler-cli": "^22.3.3",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "1.66.0",
-    "@sentry/cli": "^3.8.2",
+    "@sentry/cli": "^4.8.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/compression": "^1.8.1",
     "@types/express": "^5.0.1",
